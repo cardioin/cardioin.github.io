@@ -1,0 +1,1 @@
+{"name": "CardioIn", "short_name": "CardioIn", "lang": "pt-BR", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#ffffff", "theme_color": "#001f4e", "icons": [{"src": "simbolo-cardioin.png", "sizes": "340x340", "type": "image/png"}]}
